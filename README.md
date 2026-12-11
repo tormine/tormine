@@ -47,14 +47,11 @@ Voice/SMS/email agents that handle support and outbound for businesses.
 - **[NTO Synthetic Data](https://synthetic.ntooptimizer.com)** — synthetic transaction generator for routing research (5 merchant archetypes, BigQuery, Terraform/GCP).
 - **[Merchant Enrichment](https://merchants.ntooptimizer.com)** — Apollo/Shopify lead enrichment pipeline (Python, BigQuery, SendGrid).
 
-### 脳 Personal AI & content tooling
-- **[Brain](https://nclsjrry.com)** — Obsidian + Bun content engine driving four Twitter voices, LinkedIn, blog, and video scripts; image gen via Gemini 3 Pro (nano-banana).
-- **[Message Concierge](https://hermes.app)** — drafts replies in your voice across iMessage/WhatsApp/Instagram with human approval (MCP server, WhatsApp-web.js, Claude Sonnet 4.5).
+### 脳 AI tooling
+- **[Brain](https://nclsjrry.com)** — a knowledge base an LLM maintains: it compiles Apple Notes and Google Docs into a linked Markdown wiki in Obsidian, then drafts posts, scripts and images from it (Bun; Gemini 3 Pro for images).
 - **[LegendJerry Video](https://legendjerry.com)** — portrait → vertical lip-synced music-video pipeline (Fal AI: OmniHuman 1.5 + VEED Fabric 1.0; Veo 3.1; Gemini 2.5 Flash image editing).
-- **[Resume Optimizer](https://resume-optimizer.app)** — ATS-tailored resume rewriter (Gemini 2.5 Pro + spaCy + ReportLab).
 - **[Real Podcast](https://realpodcast.app)** — open NotebookLM-style podcast generator from documents (Fireworks Llama 3.1 405B + Bark/MeloTTS, Gradio).
 - **[Theme Generator](https://generatethemes.com)** — LLM theme generator from Reddit (Claude via OpenRouter), evaluated + stored in Chroma.
-- **[MidJourney Client](https://mj.legendjerry.com)** — unofficial MidJourney API client/server (WebSocket, Discord interactions).
 - **[Situations Rank](https://situations.app)** — Flask service ranking situational content (Firestore, Cloud Run).
 
 ### 球 European Handball Federation (client work)
