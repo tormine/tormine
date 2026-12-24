@@ -1,21 +1,37 @@
-## J: building taste infra for agents.
+# J.Nicolas
 
-Founder of **[OneShot](https://oneshotagent.com)** and **[Freway](https://freway.ai)**.
-I build AI agents that do real work and get paid for it.
+My agent could find the right person at a company and write them an email. It needed my permission to spend $0.0004 to send it.
 
-- **[OneShot](https://oneshotagent.com)**: the commercial action layer for AI agents. 35+ tools, x402 pay-per-call in USDC on Base, agent wallets, signed receipts. `240★`
-- **[oneshot-gtm](https://github.com/oneshot-agent/oneshot-gtm)**: open-source GTM agent built on OneShot. `453★`
-- **[Freway](https://freway.ai)**: conversational-commerce agent "Janine" that closes the sale at checkout. $10.2M revenue closed.
-- **[SoulHunt](https://soulhunt.ai)**: judgement-cloning. AI "souls" that do a person's work autonomously.
-- **[dev-runner](https://github.com/oneshot-agent/oneshot-gtm/pulls?q=is%3Apr+is%3Amerged+head%3Aai%2Fgtm)**: coding factory. GitHub issue → Hermes kanban → agents in git worktrees → cross-vendor review → merge-base re-verify + fail-closed secret/CI guard → PR. `1,260 PRs merged in 4 weeks`
+## What I'm building
+
+I’m building [OneShot](https://oneshotagent.com) so an agent can spend within a budget, get the work done and show you the receipt.
+
+- [TypeScript SDK](https://github.com/oneshot-agent/sdk) lets an agent pay for individual calls, from sending a message to running code.
+- [Agent skills](https://github.com/oneshot-agent/agent-skills) teach coding agents how to use OneShot.
+- [OneShot GTM](https://github.com/oneshot-agent/oneshot-gtm) helps founders find and contact prospective customers from the terminal or a local dashboard.
+
+## What I'm thinking about
+
+[The Market for Souls](https://legendjerry.com/the-market-for-souls/) · How many times do I have to pay you to do your job before I know how to do your job?
+
+[I Gave My Agent a Wallet](https://legendjerry.com/i-gave-the-agent-a-wallet/) · What happened when I let the agent pay its own bills.
+
+[The Great SaaS Delusion](https://legendjerry.com/the-great-saas-delusion/) · In 2025 I gave AI twelve to eighteen months to go from assistant to operator.
+
+[You Can’t Predict Shit](https://legendjerry.com/you-cant-predict-shit/) · My opinion of forecasters in 2012.
+
+[More essays](https://legendjerry.com/) · [Subscribe on Substack](https://lgnd.substack.com/subscribe) · [X](https://x.com/nclsjrry) · [LinkedIn](https://linkedin.com/in/legendjerry)
+
+<details>
+<summary><strong>Previous experiments</strong></summary>
+
+I founded [Freway](https://freway.ai), where Janine helps shoppers complete a purchase at checkout. I also built [SoulHunt](https://soulhunt.ai) to explore how much of a person’s judgment an agent can learn.
+
+- **[dev-runner](https://github.com/oneshot-agent/oneshot-gtm/pulls?q=is%3Apr+is%3Amerged+head%3Aai%2Fgtm)** takes a GitHub issue through implementation, review and CI in a separate worktree.
 
 Previously: consumer products past 500K users (Butter.us, Video.io), ML & data @ Erste Group ($300B+ assets), PM @ Cloudflare, earlier @ PayPal.
 
 `TypeScript` · `Python` · `LLM agents` · `model training / fine-tuning` · `x402 / on-chain` · `MCP`
-
-[LinkedIn](https://linkedin.com/in/legendjerry) · [@nclsjrry](https://x.com/nclsjrry)
-
----
 
 ### 商 OneShot — the agent commerce stack
 The action layer that lets AI agents pay for and run real-world tasks via x402 (USDC on Base).
@@ -90,3 +106,5 @@ Models I've trained, plus the serving and infra around them.
 Before software I worked in music, direction, and film — the thread behind the lyrics models, the AI music-video pipeline, and the LegendJerry handle. Reel on [Vimeo](https://vimeo.com/315299303) · music on [SoundCloud](https://soundcloud.com/legendjerry) · more at [legendjerry.com](https://legendjerry.com).
 
 > Many of these are private, research-only, or not yet live.
+
+</details>
